@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="A dollar sign and curly braces">
+  <title>configuro</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7F5"/>
+      <stop offset="1" stop-color="#F6DDDA"/>
+    </linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="20" y1="32" x2="110" y2="96">
+      <stop offset="0" stop-color="#7A1F45"/>
+      <stop offset="1" stop-color="#C2364A"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M49 50c-3-6-8-8-14-8-8 0-14 4-14 11 0 15 28 7 28 22 0 7-6 11-14 11-7 0-12-3-14-8M35 32v64"/>
+  <path d="M76 32c-8 0-10 4-10 11v10c0 7-3 11-8 11 5 0 8 4 8 11v10c0 7 2 11 10 11"/>
+  <path d="M94 32c8 0 10 4 10 11v10c0 7 3 11 8 11-5 0-8 4-8 11v10c0 7-2 11-10 11"/>
+  </g>
+  <circle cx="85" cy="64" r="6" fill="#3F1D38"/>
+</svg>
